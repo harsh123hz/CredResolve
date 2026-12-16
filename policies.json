@@ -1,0 +1,41 @@
+{
+  "discount_guardrails": {
+    "standard_domestic_rate_pct": 2.0,
+    "auto_approved_tiers": [
+      {
+        "min_monthly_gmv_inr": 0,
+        "max_monthly_gmv_inr": 499999,
+        "approved_rate_pct": 2.0,
+        "approved_perks": "Eligible for New Merchant 0% fee for 90 days up to ₹5L GMV; ₹0 setup & ₹0 AMC.",
+        "can_negotiate_rate": false
+      },
+      {
+        "min_monthly_gmv_inr": 500000,
+        "max_monthly_gmv_inr": 2499999,
+        "approved_rate_pct": 1.85,
+        "approved_perks": "Custom mid-market rate of 1.85% + GST upon KYC & bank statement verification.",
+        "can_negotiate_rate": true
+      },
+      {
+        "min_monthly_gmv_inr": 2500000,
+        "max_monthly_gmv_inr": 9999999,
+        "approved_rate_pct": 1.65,
+        "approved_perks": "Growth tier custom rate (1.65% + GST) + priority Account Manager.",
+        "can_negotiate_rate": true
+      },
+      {
+        "min_monthly_gmv_inr": 10000000,
+        "max_monthly_gmv_inr": 999999999999,
+        "approved_rate_pct": 1.45,
+        "approved_perks": "Enterprise Interchange-Plus or custom rate starting at 1.45% + GST (requires Senior Enterprise AE sign-off).",
+        "can_negotiate_rate": true
+      }
+    ],
+    "escalation_rule": "Never promise a rate below the tier's approved_rate_pct. If a customer demands an unauthorized rate, politely explain volume-based tier rules, offer the highest approved perk for their GMV, and offer to escalate to a Senior Enterprise AE if they project rapid volume growth."
+  },
+  "followup_rules": {
+    "max_automated_touches": 3,
+    "cadence_hours": [24, 72, 168],
+    "respect_opt_out": true
+  }
+}

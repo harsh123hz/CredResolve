@@ -1,0 +1,78 @@
+{
+  "company": "Razorpay India",
+  "currency": "INR",
+  "gst_note": "All platform fees exclude 18% GST (e.g., 2.00% platform fee equals 2.36% effective rate).",
+  "promotional_offers": [
+    {
+      "id": "NEW_MERCHANT_2026",
+      "name": "New Merchant Zero-Fee Launch Offer",
+      "details": "0% platform fee on domestic payments for the first 90 days or up to ₹5,00,000 cumulative GMV, whichever comes first (₹199 + GST KYC verification fee may apply).",
+      "eligibility": "New merchants activating accounts without prior Razorpay transaction history."
+    }
+  ],
+  "products": [
+    {
+      "id": "PG_STANDARD",
+      "name": "Razorpay Payment Gateway",
+      "category": "Payment Acceptance",
+      "target_segment": "Startups, SMBs, D2C brands, SaaS, Freelancers",
+      "pricing": {
+        "setup_fee": "₹0",
+        "annual_maintenance_fee": "₹0",
+        "domestic_standard_rate": "2.00% + 18% GST per transaction (UPI, Domestic Debit/Credit Cards, Netbanking, Wallets)",
+        "premium_domestic_rate": "3.00% + 18% GST (EMI, Cardless EMI, Corporate Cards, Amex/Diners, Pay Later); 2.15% + GST for RuPay Credit Card on UPI",
+        "international_rate": "3.00% + 18% GST for international cards (+1% optional chargeback protection + FX)",
+        "settlement_cycle": "T+2 working days standard (Same-day at 0.15-0.20%, Instant 10-sec settlement at 0.20-0.30%)"
+      },
+      "key_benefits": [
+        "100+ payment methods and 135+ currencies in a single checkout",
+        "Industry-leading payment success rates with automated retries",
+        "Zero setup fee and zero Annual Maintenance Charge (AMC)"
+      ]
+    },
+    {
+      "id": "MAGIC_CHECKOUT",
+      "name": "Razorpay Magic Checkout",
+      "category": "Checkout Conversion & RTO Reduction",
+      "target_segment": "D2C & E-commerce brands on Shopify, WooCommerce, or custom stacks",
+      "pricing": {
+        "pricing_model": "Performance-linked add-on fee (typically 0.5% - 1.0% on Magic Checkout orders; custom quote above ₹10L monthly GMV)"
+      },
+      "key_benefits": [
+        "Pre-filled contact & address details across 50M+ Indian shoppers via network tokenization",
+        "Up to 20-40% higher checkout conversion rates",
+        "AI-powered COD RTO (Return-to-Origin) intelligence blocks high-risk COD orders"
+      ]
+    },
+    {
+      "id": "RAZORPAYX_BANKING",
+      "name": "RazorpayX Business Banking & Payouts",
+      "category": "Business Banking & Automation",
+      "target_segment": "Growing SMBs, Marketplaces, Startups needing automated vendor payouts & payroll",
+      "pricing": {
+        "current_account": "₹0 minimum balance startup current account via partner banks",
+        "payout_links": "Pay-per-payout API & bulk payout links",
+        "razorpayx_payroll": "Starts at ₹2,499/month with automated TDS, PF, ESI, and PT compliance"
+      },
+      "key_benefits": [
+        "24x7 instant IMPS/NEFT/RTGS/UPI payouts via API or bulk upload",
+        "Automated accounting integrations (Zoho Books, Tally)",
+        "One-click vendor invoice payments and compliance filing"
+      ]
+    },
+    {
+      "id": "OPTIMIZER_ROUTE",
+      "name": "Razorpay Optimizer & Route",
+      "category": "Enterprise Multi-Gateway Routing & Marketplace Splits",
+      "target_segment": "Enterprises (>₹50L/mo GMV) and Multi-vendor Marketplaces",
+      "pricing": {
+        "route_split_fee": "0.25% + GST per split transaction",
+        "optimizer": "Custom enterprise SaaS + per-transaction routing fee"
+      },
+      "key_benefits": [
+        "Dynamic multi-PG routing boosts payment success rates by up to 5-10%",
+        "Automated vendor commission splits and escrow settlement via Route"
+      ]
+    }
+  ]
+}
