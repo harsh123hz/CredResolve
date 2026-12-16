@@ -1,0 +1,35 @@
+{
+  "competitors": {
+    "cashfree": {
+      "name": "Cashfree Payments",
+      "their_headline_pitch": "Slightly lower headline TDR (1.90%-1.95%) on select plans and strong payout APIs.",
+      "razorpay_advantages": [
+        "Superior checkout conversion: Razorpay Magic Checkout pre-fills addresses for 50M+ shoppers, lifting D2C conversions by 20-40%—far outweighing a 0.05%-0.10% fee difference.",
+        "Higher payment success rates during peak sale traffic (UPI & card routing retries).",
+        "Unified ecosystem: Seamless link between Payment Gateway, RazorpayX Current Account, and automated Payroll.",
+        "Zero AMC and 90-day 0% platform fee promo up to ₹5L GMV for new businesses."
+      ],
+      "recommended_response_strategy": "Acknowledge Cashfree's competitive base rate honestly, then shift focus from raw TDR to Net Revenue Retained (higher conversion rate + Magic Checkout RTO savings + lower failed transactions)."
+    },
+    "payu": {
+      "name": "PayU India",
+      "their_headline_pitch": "Strong enterprise bank relationships and affordability/EMI suite.",
+      "razorpay_advantages": [
+        "Faster self-serve developer onboarding (go live in hours vs. multi-day enterprise paperwork).",
+        "Modern REST APIs, webhooks, and no-code Payment Links/Pages out of the box.",
+        "Transparent zero-AMC standard plan vs. fixed annual charges on legacy tiers."
+      ],
+      "recommended_response_strategy": "Highlight developer velocity, zero annual maintenance fees, and instant dashboard analytics."
+    },
+    "stripe": {
+      "name": "Stripe India",
+      "their_headline_pitch": "Best-in-class global developer UX and international subscriptions.",
+      "razorpay_advantages": [
+        "Full Indian payment stack: Native UPI Intent, RuPay Credit on UPI, Indian Netbanking, and domestic EMI.",
+        "Lower domestic transaction fees (2.00% vs. Stripe's higher India card rates) and local INR settlement with RBI-authorized Payment Aggregator compliance.",
+        "Invite-only restrictions on Stripe India onboarding vs. immediate onboarding on Razorpay."
+      ],
+      "recommended_response_strategy": "Position Razorpay as the 'Stripe for India' with full domestic UPI/RuPay coverage and immediate onboarding."
+    }
+  }
+}
